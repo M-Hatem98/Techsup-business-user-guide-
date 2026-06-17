@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Overview – Techsup Business User Guide</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="shortcut icon" href="assets/images/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="assets/css/styles.css"/>
+</head>
+<body>
+
+<!-- TOPBAR -->
+<header class="topbar navbar navbar-expand-md px-3 px-md-4">
+  <a class="logo navbar-brand d-flex align-items-center gap-2 mb-0 py-0" href="https://www.techsupbusiness.com" target="_blank">
+    <img src="assets/images/full-logo-2.png" width="120px" alt="Logo">
+  </a>
+
+  <button class="sidebar-toggle-btn btn btn-link text-white d-md-none" type="button" onclick="toggleSidebar()" aria-label="Open guide menu">
+    <i class="bi bi-list fs-5"></i>
+  </button>
+
+  <span class="guide-badge guide-badge-inline badge rounded-pill text-white fw-semibold d-none d-sm-inline-flex ms-1 ms-md-2">
+    <i class="bi bi-book me-1"></i>User Guide
+  </span>
+
+  <div class="collapse navbar-collapse" id="topbarNav">
+    <span class="guide-badge badge rounded-pill text-white fw-semibold d-sm-none mb-2">
+      <i class="bi bi-book me-1"></i>User Guide
+    </span>
+    <div class="topbar-nav-links ms-md-auto d-flex flex-column flex-md-row align-items-md-center gap-2 gap-md-3">
+      <a href="https://www.techsupbusiness.com/contact?lang=en" target="_blank">
+        <i class="bi bi-headset"></i> Support
+      </a>
+      <a class="btn btn-top btn-sm fw-bold align-self-md-center" href="https://www.techsupbusiness.com/checkout/packages?lang=en" target="_blank">
+        Get Started
+      </a>
+    </div>
+  </div>
+</header>
+
+<div class="sidebar-overlay" id="sidebarOverlay" onclick="toggleSidebar()"></div>
+
+<!-- SIDEBAR -->
+<aside class="sidebar" id="sidebar">
+
+  <div class="sidebar-section-title">Getting Started</div>
+  <a class="sidebar-link active" href="index.html">
+    <i class="bi bi-house-door"></i> Overview
+  </a>
+  <a class="sidebar-link" href="how-it-works.html">
+    <i class="bi bi-diagram-3"></i> How It Works
+  </a>
+
+  <hr class="border-top mx-3 my-2"/>
+  <div class="sidebar-section-title">Services</div>
+  <a class="sidebar-link" href="financial.html">
+    <i class="bi bi-bar-chart-line"></i> Financial Services
+  </a>
+  <a class="sidebar-link" href="hr.html">
+    <i class="bi bi-people"></i> HR Services
+  </a>
+  <a class="sidebar-link" href="it.html">
+    <i class="bi bi-cpu"></i> IT Services
+  </a>
+
+  <hr class="border-top mx-3 my-2"/>
+  <div class="sidebar-section-title">Plans & Pricing</div>
+  <a class="sidebar-link" href="pricing.html">
+    <i class="bi bi-tag"></i> Packages & Pricing
+  </a>
+  <a class="sidebar-link" href="faq.html">
+    <i class="bi bi-patch-question"></i> FAQ
+  </a>
+
+  <hr class="border-top mx-3 my-2"/>
+  <div class="sidebar-section-title">Help</div>
+  <a class="sidebar-link" href="contact.html">
+    <i class="bi bi-envelope"></i> Contact & Support
+  </a>
+  <a class="sidebar-link" href="about.html">
+    <i class="bi bi-info-circle"></i> About Techsup
+  </a>
+
+</aside>
+
+<!-- MAIN CONTENT -->
+<main class="main-content container-fluid">
+
+  <section id="overview">
+    <div class="blue-banner position-relative overflow-hidden">
+      <span class="orange-tag badge rounded-pill d-inline-block mb-3 px-3 py-1">User Guide</span>
+      <h2>Welcome to Techsup Business</h2>
+      <p>Your complete guide to understanding our services, choosing the right package, and getting the most out of your Techsup Business experience.</p>
+    </div>
+
+    <div class="section-hero mb-4">
+      <div class="section-eyebrow d-flex align-items-center gap-2 mb-2"><i class="bi bi-compass"></i> Getting Started</div>
+      <h1 class="section-title display-6 mb-3">What is Techsup Business?</h1>
+      <div class="sec-divider rounded mb-4"></div>
+      <p class="section-desc text-secondary lh-lg">
+        Techsup Business is a B2B outsourcing platform under <strong>Techsup Holding Group</strong> — built to empower small and medium-sized companies by providing high-quality Financial, HR, and IT support services, so your team can focus on core operations while we handle the rest.
+      </p>
+    </div>
+
+    <div class="row g-3 mt-1 mb-4">
+      <div class="col-12 col-sm-6 col-lg-4">
+        <div class="guide-card card border shadow-sm orange-accent h-100">
+          <div class="guide-card-icon d-flex align-items-center justify-content-center rounded-3 mb-3 fs-5"><i class="bi bi-bar-chart-line"></i></div>
+          <h5>Financial Services</h5>
+          <p>Tele Accountant solutions — bookkeeping, tax filing, financial reports, and compliance.</p>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-4">
+        <div class="guide-card card border shadow-sm orange-accent h-100">
+          <div class="guide-card-icon d-flex align-items-center justify-content-center rounded-3 mb-3 fs-5"><i class="bi bi-people"></i></div>
+          <h5>HR Services</h5>
+          <p>Tele HR Specialist — recruitment, payroll, contracts, onboarding, and labor law compliance.</p>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-4">
+        <div class="guide-card card border shadow-sm orange-accent h-100">
+          <div class="guide-card-icon d-flex align-items-center justify-content-center rounded-3 mb-3 fs-5"><i class="bi bi-cpu"></i></div>
+          <h5>IT Services</h5>
+          <p>Tele IT Specialist — infrastructure, cybersecurity, software support, and cloud solutions.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="info-box alert alert-primary d-flex align-items-start gap-3 my-4">
+      <i class="bi bi-lightbulb-fill"></i>
+      <p>Use the <strong>sidebar on the left</strong> to jump to any section of this guide. Each page covers a specific part of the platform — from services and pricing to contacting support.</p>
+    </div>
+
+    <div class="d-flex gap-3 flex-wrap mt-4">
+      <a class="btn btn-orange d-inline-flex align-items-center gap-2 fw-semibold" href="https://www.techsupbusiness.com/checkout/packages?lang=en" target="_blank">
+        <i class="bi bi-rocket-takeoff"></i> Get Started Now
+      </a>
+      <a class="btn btn-outline-brand d-inline-flex align-items-center gap-2 fw-semibold" href="how-it-works.html">
+        <i class="bi bi-play-circle"></i> How It Works
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/script.js"></script>
+</body>
+</html>

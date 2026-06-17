@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FAQ – Techsup Business User Guide</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+    <link rel="shortcut icon" href="assets/images/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="assets/css/styles.css"/>
+</head>
+<body>
+
+<!-- TOPBAR -->
+<header class="topbar navbar navbar-expand-md px-3 px-md-4">
+  <a class="logo navbar-brand d-flex align-items-center gap-2 mb-0 py-0" href="https://www.techsupbusiness.com" target="_blank">
+    <img src="assets/images/full-logo-2.png" width="120px" alt="Logo">
+  </a>
+
+  <button class="sidebar-toggle-btn btn btn-link text-white d-md-none" type="button" onclick="toggleSidebar()" aria-label="Open guide menu">
+    <i class="bi bi-list fs-5"></i>
+  </button>
+
+  <span class="guide-badge guide-badge-inline badge rounded-pill text-white fw-semibold d-none d-sm-inline-flex ms-1 ms-md-2">
+    <i class="bi bi-book me-1"></i>User Guide
+  </span>
+
+  <div class="collapse navbar-collapse" id="topbarNav">
+    <span class="guide-badge badge rounded-pill text-white fw-semibold d-sm-none mb-2">
+      <i class="bi bi-book me-1"></i>User Guide
+    </span>
+    <div class="topbar-nav-links ms-md-auto d-flex flex-column flex-md-row align-items-md-center gap-2 gap-md-3">
+      <a href="https://www.techsupbusiness.com/contact?lang=en" target="_blank">
+        <i class="bi bi-headset"></i> Support
+      </a>
+      <a class="btn btn-top btn-sm fw-bold align-self-md-center" href="https://www.techsupbusiness.com/checkout/packages?lang=en" target="_blank">
+        Get Started
+      </a>
+    </div>
+  </div>
+</header>
+
+<div class="sidebar-overlay" id="sidebarOverlay" onclick="toggleSidebar()"></div>
+
+<!-- SIDEBAR -->
+<aside class="sidebar" id="sidebar">
+
+  <div class="sidebar-section-title">Getting Started</div>
+  <a class="sidebar-link" href="index.html">
+    <i class="bi bi-house-door"></i> Overview
+  </a>
+  <a class="sidebar-link" href="how-it-works.html">
+    <i class="bi bi-diagram-3"></i> How It Works
+  </a>
+
+  <hr class="border-top mx-3 my-2"/>
+  <div class="sidebar-section-title">Services</div>
+  <a class="sidebar-link" href="financial.html">
+    <i class="bi bi-bar-chart-line"></i> Financial Services
+  </a>
+  <a class="sidebar-link" href="hr.html">
+    <i class="bi bi-people"></i> HR Services
+  </a>
+  <a class="sidebar-link" href="it.html">
+    <i class="bi bi-cpu"></i> IT Services
+  </a>
+
+  <hr class="border-top mx-3 my-2"/>
+  <div class="sidebar-section-title">Plans & Pricing</div>
+  <a class="sidebar-link" href="pricing.html">
+    <i class="bi bi-tag"></i> Packages & Pricing
+  </a>
+  <a class="sidebar-link active" href="faq.html">
+    <i class="bi bi-patch-question"></i> FAQ
+  </a>
+
+  <hr class="border-top mx-3 my-2"/>
+  <div class="sidebar-section-title">Help</div>
+  <a class="sidebar-link" href="contact.html">
+    <i class="bi bi-envelope"></i> Contact & Support
+  </a>
+  <a class="sidebar-link" href="about.html">
+    <i class="bi bi-info-circle"></i> About Techsup
+  </a>
+
+</aside>
+
+<!-- MAIN CONTENT -->
+<main class="main-content container-fluid">
+
+  <section id="faq">
+    <div class="section-hero mb-4">
+      <div class="section-eyebrow d-flex align-items-center gap-2 mb-2"><i class="bi bi-patch-question"></i> Help</div>
+      <h1 class="section-title display-6 mb-3">Frequently Asked Questions</h1>
+      <div class="sec-divider rounded mb-4"></div>
+      <p class="section-desc text-secondary lh-lg">Answers to the most common questions about Techsup Business services, onboarding, and plans.</p>
+    </div>
+
+    <div class="mt-2">
+      <div class="faq-item card border overflow-hidden mb-2">
+        <div class="faq-question d-flex justify-content-between align-items-center p-3 fw-semibold" onclick="toggleFaq(this)">
+          What types of businesses does Techsup Business serve?
+          <i class="bi bi-chevron-down faq-chevron"></i>
+        </div>
+        <div class="faq-answer text-secondary lh-lg px-3">Techsup Business primarily serves small and medium-sized enterprises (SMEs) across various industries. Whether you're a startup that needs basic financial support or an established company requiring complete HR and IT management, services are customized to your specific needs.</div>
+      </div>
+      <div class="faq-item card border overflow-hidden mb-2">
+        <div class="faq-question d-flex justify-content-between align-items-center p-3 fw-semibold" onclick="toggleFaq(this)">
+          Can I subscribe to more than one service at the same time?
+          <i class="bi bi-chevron-down faq-chevron"></i>
+        </div>
+        <div class="faq-answer text-secondary lh-lg px-3">Yes. The Business and Enterprise plans are specifically designed for companies that require multiple service areas — Financial, HR, and IT — managed simultaneously by a dedicated team of specialists.</div>
+      </div>
+      <div class="faq-item card border overflow-hidden mb-2">
+        <div class="faq-question d-flex justify-content-between align-items-center p-3 fw-semibold" onclick="toggleFaq(this)">
+          Are services delivered remotely or on-site?
+          <i class="bi bi-chevron-down faq-chevron"></i>
+        </div>
+        <div class="faq-answer text-secondary lh-lg px-3">The vast majority of services are delivered remotely through secure digital channels and communication tools. On-site visits can be arranged for specific requirements under the Enterprise plan or by special arrangement.</div>
+      </div>
+      <div class="faq-item card border overflow-hidden mb-2">
+        <div class="faq-question d-flex justify-content-between align-items-center p-3 fw-semibold" onclick="toggleFaq(this)">
+          Is my business data kept confidential?
+          <i class="bi bi-chevron-down faq-chevron"></i>
+        </div>
+        <div class="faq-answer text-secondary lh-lg px-3">Absolutely. All client engagements are protected by signed Non-Disclosure Agreements (NDAs) and enforced data handling protocols. Your business information is never shared with any third party under any circumstances.</div>
+      </div>
+      <div class="faq-item card border overflow-hidden mb-2">
+        <div class="faq-question d-flex justify-content-between align-items-center p-3 fw-semibold" onclick="toggleFaq(this)">
+          How long does onboarding take?
+          <i class="bi bi-chevron-down faq-chevron"></i>
+        </div>
+        <div class="faq-answer text-secondary lh-lg px-3">After completing checkout, a dedicated account manager will contact you within 24 hours to schedule the onboarding call. Full service delivery typically begins within 3 to 5 business days of that call.</div>
+      </div>
+      <div class="faq-item card border overflow-hidden mb-2">
+        <div class="faq-question d-flex justify-content-between align-items-center p-3 fw-semibold" onclick="toggleFaq(this)">
+          Can I upgrade or cancel my plan?
+          <i class="bi bi-chevron-down faq-chevron"></i>
+        </div>
+        <div class="faq-answer text-secondary lh-lg px-3">Yes, plans can be upgraded at any time with no interruption to service. Cancellations are subject to the terms outlined in your signed service agreement. Contact the support team for assistance with any plan changes.</div>
+      </div>
+      <div class="faq-item card border overflow-hidden mb-2">
+        <div class="faq-question d-flex justify-content-between align-items-center p-3 fw-semibold" onclick="toggleFaq(this)">
+          What is Techsup Holding Group?
+          <i class="bi bi-chevron-down faq-chevron"></i>
+        </div>
+        <div class="faq-answer text-secondary lh-lg px-3">Techsup Business operates as a brand under Techsup Holding Group — a group of companies specializing in professional business services. The holding group oversees multiple business units all sharing a commitment to quality, reliability, and SME empowerment.</div>
+      </div>
+    </div>
+
+    <div class="d-flex gap-3 flex-wrap mt-4">
+      <a class="btn btn-outline-brand d-inline-flex align-items-center gap-2 fw-semibold" href="pricing.html">
+        <i class="bi bi-arrow-left"></i> Back
+      </a>
+      <a class="btn btn-outline-brand d-inline-flex align-items-center gap-2 fw-semibold" href="contact.html">
+        Next: Contact & Support <i class="bi bi-arrow-right"></i>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/script.js"></script>
+</body>
+</html>
